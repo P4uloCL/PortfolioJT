@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio Paulo C.</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+  <!-- tela de carregamento -->
+  <div id="preloader">
+    <div class="loader"></div>
+    
+  </div>
+  <!-- GSAP + ScrollTrigger -->
+  <script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://unpkg.com/gsap@3/dist/ScrollTrigger.min.js"></script>
+  
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>AOS.init();</script>
+  
+  <!-- ========== BARRA DE NAVEGAÇÃO FIXA NO TOPO ========== -->
+  <nav id="navegator" class="navegator">
+    <ul class="grupo-nav">
+      <li><a href="#sobre_mim">Sobre mim</a></li>
+      <li><a href="#habilidades">Habilidades</a></li>
+      <li><a href="#projetos">Portfólio</a></li>
+      <li><a href="#contatos" class="btn-contato">Contatos</a></li>
+    </ul>
+  </nav>
+  <!-- ========== SEÇÃO DE APRESENTAÇÃO ========== -->
+  <section id="inicio" class="cabecalho">
+    <div class="apresentacao-container">
+      <div class="apresentacao-left">
+      <h2>Olá! eu sou</h2>
+      <h1>Paulo Costa.</h1>
+      <h5>Full-Stack Developer / UX Design</h5>
+    <div class="social-icons">
+        <a href="#" target="_blank"><img src="Icons/Social Medias/Email.svg" alt="Email"></a>
+        <a href="#" target="_blank"><img src="Icons/Social Medias/GitHub.svg" alt="GitHub"></a>
+        <a href="#" target="_blank"><img src="Icons/Social Medias/LinkedIn.svg" alt="LinkedIn"></a>
+      </div>
+      </div>
+    <div class="apresentacao-right"></div>
+      </div>
+    <!-- Espaço reservado para futura imagem ou elemento visual -->
+    <div><!-- futuro conteúdo visual --></div>
+  </section>
+
+  <!-- ========== SOBRE MIM ========== -->
+  <section id="sobre_mim" class="sobre">
+    <!-- Título com moldura -->
+    <div class="skills-box">
+      <span>Sobre mim</span>
+    </div>
+
+    <!-- Texto de apresentação -->
+    <div class="sobre-caixa">
+      <p class="sobre-paragrafo">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+        Temporibus, fuga. Qui, ullam corrupti. Error dolores atque a
+        voluptatibus exercitationem voluptate magnam fuga nulla, nam
+        eligendi odio impedit? Laborum, maiores distinctio?
+      </p>
+    </div>
+  </section>
+
+  <!-- ========== HABILIDADES ========== -->
+  <section id="habilidades" class="habilidades">
+    <div class="skills-box">
+      <span>Habilidades</span>
+    </div>
+
+    <!-- Tecnologias em uso -->
+    <p>Usando agora</p>
+    <ul>
+      <li><img src="Icons/Usando Agora/CSS.svg" alt="CSS"></li>
+      <li><img src="Icons/Usando Agora/HTML.svg" alt="HTML"></li>
+      <li><img src="Icons/Usando Agora/JS.svg" alt="JavaScript"></li>
+      <li><img src="Icons/Usando Agora/NodeJs.svg" alt="NodeJS"></li>
+      <li><img src="Icons/Usando Agora/Python.svg   " alt="Python"></li>
+    </ul>
+
+    <!-- Tecnologias em aprendizado -->
+    <p>Aprendendo</p>
+    <ul>
+      <li><img src="Icons/Aprendendo/Figma.svg" alt="Figma"></li>
+      <li><img src="Icons/Aprendendo/React.svg" alt="React"></li>
+      <li><img src="Icons/Aprendendo/JSS.svg" alt="Jss"></li>
+    </ul>
+
+    <!-- Outras habilidades -->
+    <p>Outras habilidades</p>
+    <ul>
+      <li><img src="icons/outras habilidades/usaflag.png" alt="Inglês"></li>
+    </ul>
+  </section>
+
+  <!-- ========== PORTFÓLIO / PROJETOS ========== -->
+  <section id="projetos" class="projetos">
+    <div class="skills-box">
+      <span>Portfólio</span>
+    </div>
+
+    <div class="projetos-grid">
+      <div class="projetos-card">
+        <img src="img/projetos example/Guia-Para-Criar-Portfolio-de-Projetos-Com-Exemplos.webp" alt="Projeto 1">
+        <h3>Título do Projeto</h3>
+        <p>Descrição do projeto</p>
+      </div>
+      <div class="projetos-card">
+        <img src="img/projetos example/modelo-de-layout-de-capa-de-portfolio-de-arquitetura-logotipo-capa-de-livro-de-marca_498208-713.avif" alt="Projeto 2">
+        <h3>Título do Projeto</h3>
+        <p>Descrição do projeto</p>
+      </div>
+      
+      <div class="projetos-card glass">
+      <div class="projetos-card">
+        <img src="img/projetos example/portifolio example1.avif" alt="Projeto 3">
+        <h3>Título do Projeto</h3>
+        <p>Descrição do projeto</p>
+      </div>
+    </div>
+  </section>
+  </div>
+
+  <!-- ========== CONTATOS ========== -->
+  <section class="contatos" id="contatos">
+    <div class="skills-box">
+      <span>Contatos</span>
+    </div>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit...</p>
+
+    <form>
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" name="nome" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="mensagem">Mensagem:</label>
+      <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+</body>
+</html>

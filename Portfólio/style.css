@@ -1,0 +1,429 @@
+/* ========== FONTES EXTERNAS ========== */
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@100..900&display=swap');
+
+/* ========== VARIÁVEIS GLOBAIS ========== */
+:root {
+  --titulo: 5rem;
+  --subtitulo: 2.5rem;
+  --descricao: 1.7rem;
+}
+/* ========== RESET GLOBAL ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 62.5%; /* 1rem = 10px */
+}
+
+body {
+  font-family: "Raleway", sans-serif;
+  background: radial-gradient(circle, #ffffff, #9f9f9f89);
+  height: 100vh;
+}
+
+/* botao return top */
+
+#back-to-top {
+      position: fixed;
+      bottom: 10px;
+      right: 10px;
+      left: 50px;
+      background-color: #007bff;
+      color: white;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      display: block; /* Esconde por padrão */
+      z-index: 2;
+      margin-top: 50px;
+    }
+    
+    #back-to-top.show {
+      display: block; /* Mostra quando a classe 'show' é adicionada */
+    }
+
+
+/* ========== NAVEGAÇÃO FIXA ========== */
+.grupo-nav {
+ display: flex;
+  margin-inline: 20rem; 
+}
+
+.navegator {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 6rem;
+  background-color: #00000068;
+  backdrop-filter: blur(8px);
+  display: flex;
+  justify-content: right;
+  z-index: 1000;
+}
+
+.navegator ul {
+  display: flex;
+  list-style: none;
+  gap: 4rem;
+  align-items: center;
+}
+
+.navegator li a { 
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 1.6rem;
+  position: relative;
+  transition: color 0.2s ease;
+}
+
+.btn-contato {
+  background-color: white;
+  color: black !important; /* força o preto */
+  border-radius: 20px;
+  padding: 0.6rem 1.4rem;
+  font-weight: bold;
+  font-size: 1.5rem;
+  text-decoration: none;
+  position: relative;
+  z-index: 1;
+}
+
+.navegator li a:not(.btn-contato)::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background-color: #ffffff;
+  left: 0;
+  bottom: -4px;
+  transition: width 0.8s ease;
+}
+
+.navegator li a:not(.btn-contato):hover::after {
+  width: 100%;
+}
+
+/* ========== SEÇÃO CABEÇALHO ========== */
+.cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 100vh;
+  width: 100%;
+  padding: 10rem 5rem;
+  background-color: #000;
+  color: white;
+  gap: 5rem;
+}
+
+.cabecalho h2 {
+  font-size: 3.5rem;
+  font-weight: 300;
+}
+
+.cabecalho h1 {
+  font-size: 4.8rem;
+  font-weight: 800;
+  color: #fff;
+}
+
+.cabecalho h5 {
+  font-size: 1.8rem;
+  font-weight: 400;
+  opacity: 0.3;
+}
+
+#botao-home {
+  width: 3.5rem;
+}
+
+.apresentacao-container {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  clip-path: polygon(0 0, 45% 0, 70% 100%, 0 100%);
+  background: linear-gradient(to right, #e5e5e5 50%, black 50%);
+}
+
+.apresentacao-left {
+  flex: 1;
+  padding: 10rem 6rem;
+  color: #000;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: #e5e5e5;
+}
+
+.apresentacao-left h2 {
+ font-size: 3.5rem;
+ font-weight: 400;
+}
+
+.apresentacao-left h1 {
+ font-size: 5rem;
+ font-weight: 800;
+ color: #111; 
+}
+
+.apresentacao-left h5 {
+ font-size: 1,8rem;
+ font-weight: 400;
+ opacity: 0.5; 
+}
+
+.social-icons {
+  margin-top: 2rem;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.social-icons a {
+  display: inline-block;
+  background-color: #d9d9d9;
+  padding: 0.8rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+  background-color: #bcbcbc;
+}
+
+.social-icons img {
+  width: 24px;
+  height: 24px;
+}
+
+.apresentacao-right {
+  flex: 1;
+  background-color: #e5e5e5;
+}
+
+.btn-contato {
+  background-color: white;
+  color: black;
+  padding: 0.6rem 1.4rem;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 1.5rem;
+  transition: 0.3s ease;
+}
+
+.btn-contato:hover {
+  background-color: #eeeeee;
+}
+
+
+/* ========== SOBRE MIM ========== */
+.skills-box {
+  display: inline-block;
+  margin-bottom: 10rem;
+  padding: 1rem 5rem;
+  border: 3px solid black;
+  letter-spacing: 0.5rem;
+  font-weight: bold;
+  font-size: var(--titulo);
+  text-align: center;
+  animation: fadeInUp 1s ease-out;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+}
+
+.sobre {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 6rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.sobre h2 {
+  font-size: var(--titulo);
+}
+
+.sobre p {
+  font-size: var(--subtitulo);
+}
+
+/* ========== HABILIDADES ========== */
+.habilidades {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 6rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.habilidades p {
+  font-size: var(--subtitulo);
+  text-align: center;
+  margin: 2rem 0;
+}
+
+.habilidades ul {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  list-style: none;
+  padding: 2rem 0;
+}
+
+.habilidades ul li img {
+  width: 15rem;
+  height: 15rem;
+}
+
+/* ========== PROJETOS ========== */
+.projetos {
+  padding: 6rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.projetos h2 {
+  font-size: var(--titulo);
+}
+
+.projetos h3 {
+  font-size: var(--subtitulo);
+}
+
+.projetos p {
+  font-size: var(--descricao);
+}
+
+.projetos-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4rem;
+  padding: 3rem 0;
+}
+
+.projetos-card img {
+  width: 34rem;
+  border-radius: 1rem;
+  transition: transform 0.3s ease;
+  /* efeito de vidro */
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+
+.projetos-card:hover img {
+  transform: scale(1.05);
+}
+
+/* ========== CONTATOS ========== */
+.contatos {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 6rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto; 
+}
+
+.contatos h1 {
+  font-size: var(--titulo);
+  text-align: center;
+}
+
+.contatos p {
+  font-size: var(--subtitulo);
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+input, textarea {
+  padding: 1rem;
+  font-size: 1.6rem;
+  border: 1px solid #aaa;
+  border-radius: 0.5rem;
+}
+
+button {
+  padding: 1.2rem;
+  font-size: 1.6rem;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+
+@keyframes fadeInUp {
+  0%  {
+    opacity: 0%;
+    transform: translateY(30px)
+}
+100% {
+  opacity: 1;
+  transform: translateY(0);
+  }
+}
+
+/* ======= PRELOADER (TELA DE CARREGAMENTO) ======= */
+
+
+
+#preloader {/*  lembra de colocar um { aqui */
+  position: fixed;               /* Fixa o elemento na tela */
+  top: 0;
+  left: 0;
+  width: 100vw;                  /* Ocupa toda a largura da tela */
+  height: 100vh;                 /* Ocupa toda a altura da tela */
+  background-color: #000;        /* Cor de fundo da tela de carregamento */
+  display: flex;                 /* Centraliza o conteúdo */
+  justify-content: center;       /* Alinha horizontalmente */
+  align-items: center;           /* Alinha verticalmente */
+  z-index: 9999;                 /* Fica acima de tudo na página */
+  animation: fadeOut 1s ease 3s forwards; /* Some após 3s */
+}
+
+.loader {
+  width: 50px;
+  height: 50px;
+  border: 5px solid white;       /* Cor da borda */
+  border-top: 5px solid transparent; /* Parte “vazia” para criar efeito de rotação */
+  border-radius: 50%;            /* Faz virar um círculo */
+  animation: spin 1s linear infinite; /* Faz girar infinitamente */
+}
+
+/* Animação de rotação */
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Animação para sumir com o preloader */
+@keyframes fadeOut {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
+
